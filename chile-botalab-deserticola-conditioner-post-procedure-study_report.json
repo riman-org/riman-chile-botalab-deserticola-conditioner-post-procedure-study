@@ -862,5 +862,9 @@
       ],
       "conclusion": "Cette étude valide le Conditionneur BOTALAB Deserticola comme une solution hautement efficace et à absorption rapide pour la récupération capillaire post-procédure au Chili, excellant particulièrement dans la prévention de l'accumulation de résidus lourds (90 % Top-2-Box). Cependant, sa performance est inégalement répartie entre les microclimats, avec une insatisfaction significative concernant l'adéquation de la texture dans les régions sèches en altitude comme Santiago. Les principaux obstacles à l'adoption généralisée ne sont pas l'échec du produit mais plutôt les déficits informationnels, spécifiquement le manque de données cliniques localisées (94,5 %) et la reconnaissance limitée de la marque (85,0 %). Avec un NPS de 6,0, le produit se trouve dans une zone de « satisfaction passive ». Les recommandations stratégiques incluent le lancement d'essais cliniques localisés en partenariat avec des cliniques dermatologiques, l'optimisation de la communication tarifaire pour les segments aisés et potentiellement une reformulation pour les climats arides. En comblant le déficit de preuves, RIMAN peut convertir les utilisateurs passifs en promoteurs, consolidant la position de BOTALAB sur le marché professionnel des soins de peau coréens au Chili."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
