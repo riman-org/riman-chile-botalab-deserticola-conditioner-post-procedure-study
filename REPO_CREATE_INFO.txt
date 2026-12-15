@@ -1,0 +1,6 @@
+Owner: riman-org
+Repository name: riman-chile-botalab-deserticola-conditioner-post-procedure-study
+Description (350/350 chars): RIMAN Skincare & BOTALAB Deserticola Conditioner (formerly Water Treatment) (Chile): Clinical & Microclimate Evaluation of BOTALAB Deserticola Conditioner for Post-Procedure Fragile Barrier Stabi... 6-language paper, n=200 dataset & INCI index: https://www.riman.win/www/en/reports/detail/chile-botalab-deserticola-conditioner-post-procedure-study.ht
+Website (About URL): https://www.riman.win/www/en/reports/detail/chile-botalab-deserticola-conditioner-post-procedure-study.html
+GitHub Repo URL: https://github.com/riman-org/riman-chile-botalab-deserticola-conditioner-post-procedure-study
+GitHub Pages URL: https://riman-org.github.io/riman-chile-botalab-deserticola-conditioner-post-procedure-study/
